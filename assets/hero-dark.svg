@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" role="img" aria-label="y0uall: Rust Systems, Offensive Security, and Autonomous Agents">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="919" height="263" rx="16"/>
+    </clipPath>
+    <linearGradient id="accent-spine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3fb984"/>
+      <stop offset="50%" stop-color="#e07843"/>
+      <stop offset="100%" stop-color="#6e9ef5"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#e07843" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#e07843" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base surfaces -->
+    <rect x="0" y="0" width="920" height="264" fill="#11151c"/>
+    <rect x="540" y="0" width="380" height="264" fill="#0d1117"/>
+    <rect x="0" y="0" width="920" height="264" fill="url(#ambient)"/>
+    <line x1="540" y1="0" x2="540" y2="264" stroke="#262e3b" stroke-width="1"/>
+
+    <!-- Left panel: Identity & positioning -->
+    <!-- Geometric prompt mark -->
+    <rect x="44" y="46" width="36" height="36" rx="9" fill="#181e28" stroke="#e07843" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M55 58 L62.5 64 L55 70" fill="none" stroke="#e07843" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="65.5" y1="70" x2="72" y2="70" stroke="#f0f4f8" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Wordmark -->
+    <text x="94" y="75" fill="#f0f4f8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8">y0uall</text>
+
+    <!-- Primary focus line -->
+    <text x="44" y="122" fill="#d4dde8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="500">Rust Systems  ·  Offensive Security  ·  Autonomous Agents</text>
+
+    <!-- Editorial summary -->
+    <text x="44" y="154" fill="#8f9cab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400">Async, minimal, low-level tooling built close to the metal.</text>
+    <text x="44" y="175" fill="#8f9cab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400">From offensive security primitives to self-hosted agent runtimes.</text>
+
+    <!-- Technical spec strip -->
+    <g font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="11.5">
+      <rect x="44" y="204" width="98" height="26" rx="6" fill="#171c25" stroke="#283140" stroke-width="1"/>
+      <circle cx="57" cy="217" r="3" fill="#e07843"/>
+      <text x="66" y="221" fill="#d4dde8">Rust 2024</text>
+
+      <rect x="151" y="204" width="62" height="26" rx="6" fill="#171c25" stroke="#283140" stroke-width="1"/>
+      <text x="182" y="221" text-anchor="middle" fill="#a8b4c2">tokio</text>
+
+      <rect x="222" y="204" width="126" height="26" rx="6" fill="#171c25" stroke="#283140" stroke-width="1"/>
+      <text x="285" y="221" text-anchor="middle" fill="#a8b4c2">Linux / NT API</text>
+
+      <rect x="357" y="204" width="128" height="26" rx="6" fill="#171c25" stroke="#283140" stroke-width="1"/>
+      <text x="421" y="221" text-anchor="middle" fill="#a8b4c2">Self-Hosted AI</text>
+    </g>
+
+    <!-- Right panel: Active systems topology -->
+    <!-- Vertical spine & branches -->
+    <line x1="576" y1="62" x2="576" y2="202" stroke="url(#accent-spine)" stroke-width="1.5" stroke-opacity="0.7"/>
+    <line x1="576" y1="62" x2="602" y2="62" stroke="#3fb984" stroke-width="1.2" stroke-opacity="0.65"/>
+    <line x1="576" y1="132" x2="602" y2="132" stroke="#e07843" stroke-width="1.2" stroke-opacity="0.65"/>
+    <line x1="576" y1="202" x2="602" y2="202" stroke="#6e9ef5" stroke-width="1.2" stroke-opacity="0.65"/>
+
+    <circle cx="576" cy="62" r="3.5" fill="#0d1117" stroke="#3fb984" stroke-width="1.6"/>
+    <circle cx="576" cy="132" r="3.5" fill="#0d1117" stroke="#e07843" stroke-width="1.6"/>
+    <circle cx="576" cy="202" r="3.5" fill="#0d1117" stroke="#6e9ef5" stroke-width="1.6"/>
+
+    <!-- Node 1: pwnbox -->
+    <rect x="602" y="34" width="286" height="56" rx="10" fill="#141922" stroke="#273140" stroke-width="1"/>
+    <circle cx="620" cy="54" r="3.5" fill="#3fb984"/>
+    <text x="633" y="58" fill="#f0f4f8" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600">pwnbox</text>
+    <text x="872" y="57" text-anchor="end" fill="#3fb984" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="600">PUBLIC</text>
+    <text x="633" y="77" fill="#8f9cab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5">6-phase async recon &amp; enumeration</text>
+
+    <!-- Node 2: clawsh -->
+    <rect x="602" y="104" width="286" height="56" rx="10" fill="#141922" stroke="#273140" stroke-width="1"/>
+    <circle cx="620" cy="124" r="3.5" fill="#e07843"/>
+    <text x="633" y="128" fill="#f0f4f8" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600">clawsh</text>
+    <text x="872" y="127" text-anchor="end" fill="#8f9cab" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="500">PRIVATE</text>
+    <text x="633" y="147" fill="#8f9cab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5">C2 handler · implant · encrypted wire</text>
+
+    <!-- Node 3: autonomous agents -->
+    <rect x="602" y="174" width="286" height="56" rx="10" fill="#141922" stroke="#273140" stroke-width="1"/>
+    <circle cx="620" cy="194" r="3.5" fill="#6e9ef5"/>
+    <text x="633" y="198" fill="#f0f4f8" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600">ai-agents</text>
+    <text x="872" y="197" text-anchor="end" fill="#8f9cab" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="500">R&amp;D</text>
+    <text x="633" y="217" fill="#8f9cab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5">Long-term memory · tools · delegation</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="919" height="263" rx="16" fill="none" stroke="#262e3b" stroke-width="1"/>
+</svg>
